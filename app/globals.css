@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* Tema claro "energia" com acento âmbar — identidade própria na coleção */
+  --color-ink: #2a2410;
+  --color-accent: #d97706; /* âmbar */
+  --color-paper: #fffbf2;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  min-height: 100dvh;
+  color: var(--color-ink);
+  background:
+    radial-gradient(75% 45% at 50% -5%, #fef0cd 0%, transparent 60%),
+    var(--color-paper);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: #fde68a;
+  color: #2a2410;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
